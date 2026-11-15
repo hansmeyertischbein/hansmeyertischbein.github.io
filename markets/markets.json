@@ -24,6 +24,11 @@
       "slug": "norwegian-power-retail",
       "name": "Norwegian household power retail",
       "date": "2026-11-08"
+    },
+    {
+      "slug": "norwegian-corporate-banking",
+      "name": "Norwegian corporate banking",
+      "date": "2026-11-15"
     }
   ]
 }
