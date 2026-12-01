@@ -1,5 +1,26 @@
 {
- "updated": "2026-11-01T05:10:13Z",
+ "updated": "2026-12-01T06:42:22Z",
  "k": 10,
- "months": []
+ "months": [
+  {
+   "formed": "2026-10-30",
+   "held_to": "2026-11-27",
+   "picks": [
+    "DNB",
+    "GJF",
+    "STB",
+    "SB1NO",
+    "ORK",
+    "VEI",
+    "ENTRA",
+    "MOWI",
+    "TEL",
+    "LSG"
+   ],
+   "ret": 0.0507,
+   "osebx": -0.0335,
+   "cum": 0.0507,
+   "cum_osebx": -0.0335
+  }
+ ]
 }
