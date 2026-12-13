@@ -34,6 +34,11 @@
       "slug": "norwegian-savings-bank-valuation",
       "name": "Norwegian listed savings banks",
       "date": "2026-11-29"
+    },
+    {
+      "slug": "norwegian-card-payments",
+      "name": "Norwegian card payments",
+      "date": "2026-12-13"
     }
   ]
 }
