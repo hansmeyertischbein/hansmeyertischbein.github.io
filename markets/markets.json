@@ -39,6 +39,11 @@
       "slug": "norwegian-card-payments",
       "name": "Norwegian card payments",
       "date": "2026-12-13"
+    },
+    {
+      "slug": "norwegian-savings-bank-customer-dividends",
+      "name": "Norwegian savings bank customer dividends",
+      "date": "2026-12-20"
     }
   ]
 }
